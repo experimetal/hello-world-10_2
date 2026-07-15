@@ -1,0 +1,10 @@
+{
+  "name": "hello-world-10_2",
+  "version": "1.0.0",
+  "description": "Hello World in 10 languages, styled with the Coder theme.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
